@@ -1,0 +1,7 @@
+# versões fixas usadas nos testes: instale com  pip install -r requirements.txt
+visual-odometer @ git+https://github.com/odometriavisual/visual-odometer@89b769b0167f0a1ff1424e5e265cc3200f74d854
+opencv-python==4.13.0.92
+numpy==2.4.6
+scipy==1.17.1
+pillow==11.3.0
+matplotlib==3.11.0
